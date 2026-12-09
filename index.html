@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2a160a">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Emerald · Zumurrud Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><div id="bgl"></div><div class="wrap">
+<h1>Emerald <b>·</b> زمرد</h1><p class="sub">Everything for the film, in one place.</p>
+<nav id="nav"></nav><main id="main"></main>
+<div class="foot"><button class="btn" id="bgb">Change background photo</button><input id="bgf" type="file" accept="image/*" hidden><button class="btn" id="lg" hidden>Dictation: English</button><span id="st" class="sub"></span></div>
+</div>
+<script src="seed.js"></script>
+<script src="shim.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+</body></html>
